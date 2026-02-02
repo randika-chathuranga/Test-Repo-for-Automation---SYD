@@ -1,0 +1,156 @@
+{
+    "spaceSearchWidget": {
+        "package_01": "Filming", 
+        "suburb_01": "Sydney",
+        "bookingRequest": {
+            "package_01": "Meeting",
+            "suburb_01": "Millers Point"
+        }
+    },
+    "SpaceListPage": {
+        "facility_01": "Juanita Nielsen Centre - Community Hall ",
+        "suburb_02": "Woolloomooloo",
+        "bookingRequest": {
+            "suburb_01": "Millers Point",
+            "facility_01": "Abraham Mott Hall",
+            "package_01": "Meeting"
+        }
+    },
+    "guestDetails": {
+        "givenName": "Test",
+        "familyName": "Automation_Guest",
+        "mobileNum": "0422222222",
+        "emailAddress": "akshitha+testAuto@optimosoftware.co.uk"
+    },
+    "spaceEnquiryText": "This enquiry was generated through an automated web portal test run for space booking",
+    "newAccountDetails": {
+        "firstName": "Test",
+        "lastName": "Automation",
+        "mobileNum": "0422222222",
+        "password": "test@Automation10110",
+        "concession_1": "Standard",
+        "address_1": "Sydney Road, Campbellfield",
+        "orgAccountDetails": {
+            "orgName": "OPTIMO Test Automation",
+            "orgType": "Standard",
+            "ABN": "TA12345",
+            "phoneNum": "0422222333",
+            "yourPosition": "OPTIMO QA",
+            "email": "testAutomation@optimo.co.uk"
+        }
+    },
+    "testAutoAccLoginDetails": {
+        "email": "",
+        "password": ""
+    },
+    "eventSearchWidget": {
+        "category_01": "Children & Family",
+        "suburb_01": "Millers Point",
+        "when": "Next 30 days"
+    },
+    "eventEnquiry": {
+        "category": "Nightlife",
+        "suburb_01": "",
+        "eventName": "OptimoTestingEventSingleDay "
+    },
+    "guestEventsBookAndPay": {
+        "category": "Nightlife",
+        "suburb_01": "",
+        "eventName": "OptimoTestingEventSingleDay"
+    },
+    "appointment": {
+        "In_person_appointment": "In person appointment with Customer Service Officer",
+        "Planning_advice_phone_call": "Planning advice phone call",
+        "location": "Glebe Neighbourhood Service Centre",
+        "enquiry": "Test enquiry automation",
+        "typeOfApplication": "Phone call",
+        "suburb_option": "Alexandria",
+        "lotAndDpSpNumber": "12345",
+        "developmentAddress": "123, Main Street, Sydney",
+        "adviceDescription": "Planning advice for renovation",
+        "firstName": "Test",
+        "lastName": "Automation",
+        "mobile": "0422222222",
+        "email": "test@example.com"
+    },
+
+    "ClientDetails":{
+        "clientTitle" :"City of Sydney",
+        "ABN" :"ABN 22 636 550 790",
+        "Address1" :"Town Hall House",
+        "Address2" :"Level 3, 456 Kent Street",
+        "Address3" :"Sydney NSW 2001",
+        "Phone" :"02 9265 9333",
+        "Email" :"communityvenues@cityofsydney.nsw.gov.au"
+    },
+    "attendeeCaptureProfileFields": {
+        "titleDropdown": {
+            "title": "Mr"
+        },
+        "specialInstruction": {
+            "inputData": "test instruction"
+        },
+        "relationship": {
+            "inputData": "test relationship"
+        },
+        "reference": {
+            "inputData": "test reference"
+        },
+        "mobile": {
+            "inputData": "0714335241"
+        },
+        "lastName": {
+            "inputData": "test last name"
+        },
+        "gender": {
+            "selected": "Male"
+        },
+        "firstName": {
+            "inputData": "test first name"
+        },
+        "email": {
+            "inputData": "randika@gmail.com"
+        },
+        "displayName": {
+            "inputData": "test display name"
+        },
+        "company": {
+            "inputData": "test company"
+        },
+        "cateringNote": {
+            "inputData": "test catering note"
+        },
+        "age": {
+            "inputData": "20"
+        }
+    },
+    "questionsAndAnswers": [
+        {
+            "question": "Have you ever participated in any programs",
+            "answer": "Yes"
+        },
+        {
+            "question": "What interested you",
+            "answer": "Food"
+        },
+        {
+            "question": "What are required ingredients for a cake",
+            "answer": "Eggs"
+        }
+    ],
+    "mailslurpTestAccounts": {
+        "bookingEnquireInboxID": "0e9da83a-db0f-4351-aacd-833147b02f6b",
+        "bookingRequestInboxID": "",
+        "bookPayInboxID": ""
+    },
+    "paymentGatewayCardDetails": {
+        "cardNum": "4444333322221111",
+        "expDateMonth": "08",
+        "expDateYear": "27",
+        "cvn": "123"
+    },
+    "documentTypes": {
+        "PLI": "Public Liability Insurance"
+    },
+    "howCanWeConnectEmail": "akshitha@optimosoftware.co.uk"
+}

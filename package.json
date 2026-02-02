@@ -1,0 +1,23 @@
+{
+  "name": "webportal",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "sydsandbox": "cross-env test_env=sydsandbox npx playwright test --workers=1",
+    "": ""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@alex_neo/playwright-azure-reporter": "^1.16.2",
+    "@playwright/test": "^1.41.2",
+    "@types/node": "^20.19.24",
+    "cross-env": "^7.0.3",
+    "dotenv": "^17.2.3"
+  },
+  "dependencies": {
+    "mailslurp-client": "^16.0.0"
+  }
+}
